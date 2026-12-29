@@ -1,0 +1,379 @@
+[
+  {
+    "id": "blusa-lino-arena",
+    "nombre": "Blusa de lino arena",
+    "categoria": "ropa",
+    "marca": "Zara",
+    "precio": 520,
+    "imagen": "/images/ropa/blusa-lino-arena.svg",
+    "descripcion": "Blusa ligera de lino con caída suave. Ideal para tardes de sol, café en casa y salidas sin prisa.",
+    "destacado": false,
+    "codigo": "RO-001",
+    "tallas": [
+      "CH",
+      "M",
+      "G"
+    ],
+    "colores": [
+      "Arena",
+      "Blanco",
+      "Rosa"
+    ],
+    "stockVariantes": {
+      "CH|Arena": 1,
+      "CH|Blanco": 2,
+      "CH|Rosa": 0,
+      "M|Arena": 1,
+      "M|Blanco": 0,
+      "M|Rosa": 1,
+      "G|Arena": 0,
+      "G|Blanco": 1,
+      "G|Rosa": 0
+    }
+  },
+  {
+    "id": "vestido-manta-tejida",
+    "nombre": "Vestido de manta tejida",
+    "categoria": "ropa",
+    "marca": "Zara",
+    "precio": 890,
+    "imagen": "/images/ropa/vestido-manta-tejida.svg",
+    "descripcion": "Vestido de manta de algodón, fresco y cómodo. Una pieza que abraza y dura temporadas.",
+    "destacado": true,
+    "codigo": "RO-002",
+    "tallas": [
+      "CH",
+      "M",
+      "G"
+    ],
+    "colores": [
+      "Crudo",
+      "Terracota",
+      "Oliva"
+    ],
+    "precioAnterior": 1150,
+    "stockVariantes": {
+      "CH|Crudo": 1,
+      "CH|Terracota": 0,
+      "CH|Oliva": 1,
+      "M|Crudo": 1,
+      "M|Terracota": 1,
+      "M|Oliva": 0,
+      "G|Crudo": 0,
+      "G|Terracota": 1,
+      "G|Oliva": 1
+    }
+  },
+  {
+    "id": "sueter-lana-crema",
+    "nombre": "Suéter de lana crema",
+    "categoria": "ropa",
+    "marca": "H&M",
+    "precio": 680,
+    "imagen": "/images/ropa/sueter-lana-crema.svg",
+    "descripcion": "Lana suave que abriga sin picar. Perfecto para las noches frescas.",
+    "destacado": false,
+    "codigo": "RO-003",
+    "tallas": [
+      "CH",
+      "M",
+      "G",
+      "XG"
+    ],
+    "colores": [
+      "Crema",
+      "Gris",
+      "Café"
+    ],
+    "stockVariantes": {
+      "CH|Crema": 1,
+      "CH|Gris": 0,
+      "CH|Café": 0,
+      "M|Crema": 1,
+      "M|Gris": 0,
+      "M|Café": 1,
+      "G|Crema": 0,
+      "G|Gris": 1,
+      "G|Café": 0,
+      "XG|Crema": 1,
+      "XG|Gris": 0,
+      "XG|Café": 0
+    }
+  },
+  {
+    "id": "cartera-cuero-miel",
+    "nombre": "Cartera de cuero miel",
+    "categoria": "carteras",
+    "marca": "Coach",
+    "precio": 450,
+    "imagen": "/images/carteras/cartera-cuero-miel.svg",
+    "descripcion": "Cartera de cuero curtido en tono miel, con compartimentos pensados para el día a día.",
+    "destacado": true,
+    "codigo": "CA-001",
+    "precioAnterior": 590
+  },
+  {
+    "id": "cartera-lino-bordada",
+    "nombre": "Cartera de lino bordada",
+    "categoria": "carteras",
+    "marca": "Guess",
+    "precio": 320,
+    "imagen": "/images/carteras/cartera-lino-bordada.svg",
+    "descripcion": "Cartera de lino con bordado en hilo de algodón. Ligera, linda y con mucho detalle.",
+    "destacado": false,
+    "codigo": "CA-002"
+  },
+  {
+    "id": "monedero-telar",
+    "nombre": "Monedero de telar",
+    "categoria": "carteras",
+    "marca": "Mango",
+    "precio": 180,
+    "imagen": "/images/carteras/monedero-telar.svg",
+    "descripcion": "Monedero de telar de cintura, pequeño pero con toda la calidez de una pieza bien hecha.",
+    "destacado": false,
+    "codigo": "CA-003"
+  },
+  {
+    "id": "bolsa-yute-natural",
+    "nombre": "Bolsa de yute natural",
+    "categoria": "bolsas",
+    "marca": "Mango",
+    "precio": 390,
+    "imagen": "/images/bolsas/bolsa-yute-natural.svg",
+    "descripcion": "Bolsa de yute resistente y amplia, ideal para el mercado, la playa o el día a día.",
+    "destacado": false,
+    "codigo": "BO-001"
+  },
+  {
+    "id": "bolsa-tejida-ocaso",
+    "nombre": "Bolsa tejida ocaso",
+    "categoria": "bolsas",
+    "marca": "Coach",
+    "precio": 560,
+    "imagen": "/images/bolsas/bolsa-tejida-ocaso.svg",
+    "imagenes": [
+      "/images/bolsas/bolsa-tejida-ocaso-2.svg",
+      "/images/bolsas/bolsa-tejida-ocaso-3.svg"
+    ],
+    "descripcion": "Bolsa tejida en tonos cálidos de atardecer. Una pieza que levanta cualquier outfit.",
+    "destacado": true,
+    "codigo": "BO-002",
+    "precioAnterior": 720
+  },
+  {
+    "id": "morral-algodon-oliva",
+    "nombre": "Morral de algodón oliva",
+    "categoria": "bolsas",
+    "marca": "Mango",
+    "precio": 340,
+    "imagen": "/images/bolsas/morral-algodon-oliva.svg",
+    "descripcion": "Morral de algodón en verde oliva, cómodo y práctico para llevar lo esencial.",
+    "destacado": false,
+    "codigo": "BO-003"
+  },
+  {
+    "id": "mochila-lona-tierra",
+    "nombre": "Mochila de lona tierra",
+    "categoria": "mochilas",
+    "marca": "Herschel",
+    "precio": 640,
+    "imagen": "/images/mochilas/mochila-lona-tierra.svg",
+    "descripcion": "Mochila de lona en tono tierra con bolsillos amplios. Resistente, sencilla y lista para el viaje.",
+    "destacado": true,
+    "codigo": "MO-001"
+  },
+  {
+    "id": "mochila-rafia-verde",
+    "nombre": "Mochila de rafia verde",
+    "categoria": "mochilas",
+    "marca": "Mango",
+    "precio": 720,
+    "imagen": "/images/mochilas/mochila-rafia-verde.svg",
+    "descripcion": "Mochila tejida en rafia verde, fresca y con carácter. Perfecta para paseos y escapadas.",
+    "destacado": false,
+    "codigo": "MO-002"
+  },
+  {
+    "id": "mochila-mini-canela",
+    "nombre": "Mochila mini canela",
+    "categoria": "mochilas",
+    "marca": "Herschel",
+    "precio": 480,
+    "imagen": "/images/mochilas/mochila-mini-canela.svg",
+    "descripcion": "Mochila pequeña en tono canela para llevar lo justo: cartera, llaves y buen humor.",
+    "destacado": false,
+    "codigo": "MO-003"
+  },
+  {
+    "id": "monedero-cuero-avellana",
+    "nombre": "Monedero de cuero avellana",
+    "categoria": "monederos",
+    "marca": "Coach",
+    "precio": 160,
+    "imagen": "/images/monederos/monedero-cuero-avellana.svg",
+    "descripcion": "Monedero pequeño de cuero en tono avellana, con cierre de botón. Cabe en cualquier bolsillo.",
+    "destacado": false,
+    "codigo": "MN-001"
+  },
+  {
+    "id": "monedero-lino-flores",
+    "nombre": "Monedero de lino con flores",
+    "categoria": "monederos",
+    "marca": "Guess",
+    "precio": 140,
+    "imagen": "/images/monederos/monedero-lino-flores.svg",
+    "descripcion": "Monedero de lino bordado con flores en hilo de algodón. Lindo y ligero para el día a día.",
+    "destacado": false,
+    "codigo": "MN-002"
+  },
+  {
+    "id": "monedero-telar-margarita",
+    "nombre": "Monedero de telar margarita",
+    "categoria": "monederos",
+    "marca": "Guess",
+    "precio": 190,
+    "imagen": "/images/monederos/monedero-telar-margarita.svg",
+    "descripcion": "Telar con detalle de margarita: una pieza pequeña, única y llena de carácter.",
+    "destacado": true,
+    "codigo": "MN-003"
+  },
+  {
+    "id": "aros-plata-luna",
+    "nombre": "Aros de plata luna",
+    "categoria": "joyeria",
+    "marca": "Swarovski",
+    "precio": 320,
+    "imagen": "/images/joyeria/aros-plata-luna.svg",
+    "descripcion": "Aros ligeros de plata con forma de media luna. Un detalle sutil que combina con todo.",
+    "destacado": false,
+    "codigo": "JO-001"
+  },
+  {
+    "id": "collar-cuentas-ambar",
+    "nombre": "Collar de cuentas ámbar",
+    "categoria": "joyeria",
+    "marca": "Pandora",
+    "precio": 480,
+    "imagen": "/images/joyeria/collar-cuentas-ambar.svg",
+    "descripcion": "Collar de cuentas en tonos ámbar. Cálido, único y lleno de carácter.",
+    "destacado": true,
+    "codigo": "JO-002"
+  },
+  {
+    "id": "anillo-ajustable-hoja",
+    "nombre": "Anillo ajustable hoja",
+    "categoria": "joyeria",
+    "marca": "Tous",
+    "precio": 260,
+    "imagen": "/images/joyeria/anillo-ajustable-hoja.svg",
+    "descripcion": "Anillo ajustable con forma de hoja, cómodo y perfecto para regalar.",
+    "destacado": false,
+    "codigo": "JO-003"
+  },
+  {
+    "id": "jabon-avena-miel",
+    "nombre": "Jabón de avena y miel",
+    "categoria": "cosmeticos",
+    "marca": "Nivea",
+    "precio": 90,
+    "imagen": "/images/cosmeticos/jabon-avena-miel.svg",
+    "descripcion": "Jabón de avena y miel, suave con la piel y con aroma cálido a hogar.",
+    "destacado": false,
+    "codigo": "CO-001"
+  },
+  {
+    "id": "aceite-serum-rosa",
+    "nombre": "Aceite sérum de rosa",
+    "categoria": "cosmeticos",
+    "marca": "L'Oréal",
+    "precio": 240,
+    "imagen": "/images/cosmeticos/aceite-serum-rosa.svg",
+    "descripcion": "Aceite facial de rosa mosqueta en frasco de vidrio. Nutre y deja la piel luminosa.",
+    "destacado": false,
+    "codigo": "CO-002"
+  },
+  {
+    "id": "vela-cera-soya",
+    "nombre": "Vela de cera de soya",
+    "categoria": "cosmeticos",
+    "marca": "Zara Home",
+    "precio": 180,
+    "imagen": "/images/cosmeticos/vela-cera-soya.svg",
+    "descripcion": "Vela aromática de cera de soya con notas de vainilla y madera. Para tardes lentas en casa.",
+    "destacado": true,
+    "codigo": "CO-003"
+  },
+  {
+    "id": "camisa-lino-perla",
+    "nombre": "Camisa de lino perla",
+    "categoria": "ropa",
+    "marca": "Zara",
+    "precio": 590,
+    "imagen": "/images/ropa/camisa-lino-perla.svg",
+    "descripcion": "Camisa de lino en tono perla, de corte holgado y caída natural. Fresca para cualquier ocasión.",
+    "destacado": true,
+    "codigo": "RO-004",
+    "tallas": [
+      "M",
+      "G",
+      "XG"
+    ],
+    "colores": [
+      "Perla",
+      "Azul cielo"
+    ],
+    "stockVariantes": {
+      "M|Perla": 1,
+      "M|Azul cielo": 0,
+      "G|Perla": 1,
+      "G|Azul cielo": 1,
+      "XG|Perla": 0,
+      "XG|Azul cielo": 1
+    }
+  },
+  {
+    "id": "bolsa-cuero-canela",
+    "nombre": "Bolsa de cuero canela",
+    "categoria": "bolsas",
+    "marca": "Michael Kors",
+    "precio": 980,
+    "imagen": "/images/bolsas/bolsa-cuero-canela.svg",
+    "descripcion": "Bolsa de cuero en tono canela, amplia y atemporal. Un clásico que acompaña todos los días.",
+    "destacado": true,
+    "codigo": "BO-004"
+  },
+  {
+    "id": "aretes-dorados-gota",
+    "nombre": "Aretes dorados gota",
+    "categoria": "joyeria",
+    "marca": "Tous",
+    "precio": 380,
+    "imagen": "/images/joyeria/aretes-dorados-gota.svg",
+    "descripcion": "Aretes dorados con forma de gota, ligeros y luminosos. Un detalle discreto que levanta el look.",
+    "destacado": true,
+    "codigo": "JO-004"
+  },
+  {
+    "id": "mochila-urbana-negro",
+    "nombre": "Mochila urbana negro",
+    "categoria": "mochilas",
+    "marca": "Adidas",
+    "precio": 710,
+    "imagen": "/images/mochilas/mochila-urbana-negro.svg",
+    "descripcion": "Mochila urbana en negro con compartimentos prácticos y correas cómodas para llevar todo el día.",
+    "destacado": false,
+    "codigo": "MO-004"
+  },
+  {
+    "id": "crema-manos-almendra",
+    "nombre": "Crema de manos almendra",
+    "categoria": "cosmeticos",
+    "marca": "Nivea",
+    "precio": 130,
+    "imagen": "/images/cosmeticos/crema-manos-almendra.svg",
+    "descripcion": "Crema hidratante de manos con aroma a almendra. Textura ligera y cuidado diario.",
+    "destacado": false,
+    "codigo": "CO-004"
+  }
+]

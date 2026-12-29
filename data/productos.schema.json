@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://bazar-online.local/schemas/productos.schema.json",
+  "title": "Catálogo de Bazar Online",
+  "description": "Contrato de datos del catálogo. Hoy se lee desde data/productos.json; mañana la API o base de datos debe devolver exactamente esta misma forma para no tocar la interfaz.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "description": "Una pieza del bazar. Por defecto es única (stock = 1).",
+    "required": ["id", "nombre", "categoria", "marca", "precio", "imagen", "descripcion"],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+        "description": "Slug único en minúsculas, sin acentos ni espacios. Define /producto/<id> y el nombre del archivo de imagen. Ej.: 'blusa-lino-arena'."
+      },
+      "nombre": {
+        "type": "string",
+        "minLength": 2,
+        "description": "Nombre visible de la pieza, con mayúscula inicial y estilo oración. Ej.: 'Blusa de lino arena'."
+      },
+      "categoria": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+        "description": "Slug de la categoría en minúsculas, sin acentos: 'ropa', 'carteras', 'bolsas', 'mochilas', 'monederos', 'joyeria', 'cosmeticos'. Las categorías se derivan de este campo."
+      },
+      "marca": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Nombre canónico exacto de la marca (misma ortografía y mayúsculas en todos sus productos): 'Coach', 'L'Oréal', 'Michael Kors'. Las marcas se derivan de este campo."
+      },
+      "precio": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "description": "Precio actual en MXN, número sin $ ni comas. Ej.: 520."
+      },
+      "precioAnterior": {
+        "type": "number",
+        "exclusiveMinimum": 0,
+        "description": "Opcional. Precio original, debe ser mayor que 'precio'; muestra la oferta tachada y el porcentaje de descuento."
+      },
+      "imagen": {
+        "type": "string",
+        "pattern": "^(/images/|https?://)",
+        "description": "Foto principal. Local: '/images/<categoria>/<id>.jpg' (o .webp/.png/.svg) relativa a public/. El nombre de archivo debe coincidir con 'id'."
+      },
+      "imagenes": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "pattern": "^(/images/|https?://)"
+        },
+        "description": "Opcional. Fotos adicionales para la galería del detalle."
+      },
+      "descripcion": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Texto corto y natural que se muestra en el detalle y se usa en la búsqueda."
+      },
+      "destacado": {
+        "type": "boolean",
+        "description": "Opcional. true para poder aparecer en la selección del home."
+      },
+      "disponible": {
+        "type": "boolean",
+        "description": "Opcional. false = agotada (no se puede agregar al carrito; muestra 'Avísame si vuelve'). Si se omite o es true, está disponible."
+      },
+      "codigo": {
+        "type": "string",
+        "pattern": "^[A-Z]{2,3}-\\d{3}$",
+        "description": "Opcional pero recomendado. Código interno único: prefijo de categoría (RO, CA, BO, MO, MN, JO, CO) + 3 dígitos, ej. 'RO-001'. Viaja al carrito y a WhatsApp."
+      },
+      "tallas": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "enum": ["CH", "M", "G", "XG"]
+        },
+        "description": "Opcional. Tallas estándar disponibles. Solo se muestra el selector si está registrado."
+      },
+      "colores": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "enum": ["Arena", "Azul cielo", "Blanco", "Café", "Crema", "Crudo", "Gris", "Oliva", "Perla", "Rosa", "Terracota"]
+        },
+        "description": "Opcional. Colores estándar con mayúscula inicial. Solo se muestra el selector si está registrado."
+      },
+      "stock": {
+        "type": "integer",
+        "minimum": 0,
+        "default": 1,
+        "description": "Opcional. Existencias de la pieza. Por defecto 1 (pieza única); 0 = agotada; 2 o más solo cuando hay repetidas."
+      },
+      "stockVariantes": {
+        "type": "object",
+        "description": "Opcional. Existencias por combinación Talla|Color, ej. {\"M|Arena\": 1, \"G|Arena\": 0}. Las combinaciones no listadas valen 1 por defecto; 0 = variante agotada.",
+        "propertyNames": {
+          "pattern": "^[^|]*\\|[^|]*$"
+        },
+        "additionalProperties": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}
